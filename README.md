@@ -20,6 +20,3 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
 ![Claude Code CLI](https://img.shields.io/badge/Claude_Code_CLI-111827?style=flat&logo=anthropic&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white)
-
-### Side projects
-- [**Axelor MCP**](https://github.com/JulienLach/axelor-mcp) - MCP server connecting Claude to Axelor ERP through natural language commands
